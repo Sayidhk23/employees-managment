@@ -1,0 +1,18 @@
+{% load static %}
+
+
+ <h1 style="text-align:center">Add Employee</h1>
+    <form method="POST"  enctype="multipart/form-data">
+        {% csrf_token %}
+        <div class="col-6" style="background-color:PaleGreen; margin:20px auto;
+                    border:2px solid #333; padding: 20px; border-radius:6px ; width:50%;">
+            <table style="width: 50%;">
+        {{ form.as_p }}
+            </table>
+        <div style="text-align:center; margin-top:20px;">
+        <button type="submit" class="btn btn-dark" style="width:120px; height:30px;"> Submit </button>
+        </div>
+        </div>
+    </form>
+
+

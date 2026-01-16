@@ -1,0 +1,152 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+/* Page background */
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #333;
+}
+
+/* Main container */
+.container {
+    width: 90%;
+    max-width: 1100px;
+    background: #ffffff;
+    padding: 32px;
+    border-radius: 18px;
+    box-shadow: 0 25px 55px rgba(0, 0, 0, 0.25);
+}
+
+/* Title */
+.container h2 {
+    text-align: center;
+    margin-bottom: 28px;
+    font-size: 28px;
+    font-weight: 700;
+    color: #2c3e50;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    overflow: hidden;
+    border-radius: 14px;
+}
+
+/* Header */
+thead {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+thead th {
+    padding: 15px 18px;
+    text-align: left;
+    font-size: 14px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #ffffff;
+}
+
+/* Table rows */
+tbody tr {
+    transition: all 0.3s ease;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f4f6fb;
+}
+
+tbody tr:nth-child(odd) {
+    background-color: #ffffff;
+}
+
+/* Hover effect */
+tbody tr:hover {
+    background-color: #eef2ff;
+    transform: scale(1.01);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12);
+}
+
+/* Cells */
+td {
+    padding: 14px 18px;
+    font-size: 15px;
+    color: #2f3640;
+}
+
+/* Status badge */
+.status {
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+    display: inline-block;
+}
+
+/* Active */
+.status.active {
+    background: linear-gradient(135deg, #d4edda, #a8e6cf);
+    color: #1e7e34;
+}
+
+/* Inactive */
+.status.inactive {
+    background: linear-gradient(135deg, #f8d7da, #f5b7b1);
+    color: #a71d2a;
+}
+
+/* Action buttons */
+.action-btns {
+    display: flex;
+    gap: 8px;
+}
+
+/* Buttons */
+.btn {
+    padding: 7px 14px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    color: #fff;
+    transition: all 0.2s ease;
+}
+
+/* Edit button */
+.btn-update {
+    background: linear-gradient(135deg, #17a2b8, #20c997);
+}
+
+.btn-update:hover {
+    opacity: 0.9;
+    transform: translateY(-1px);
+}
+
+/* Delete button */
+.btn-delete {
+    background: linear-gradient(135deg, #dc3545, #c82333);
+}
+
+.btn-delete:hover {
+    opacity: 0.9;
+    transform: translateY(-1px);
+}
+
+/* Empty state */
+tbody td[colspan] {
+    text-align: center;
+    font-weight: 500;
+    color: #7f8c8d;
+    padding: 25px;
+}

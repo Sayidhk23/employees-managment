@@ -1,0 +1,155 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+/* Page background */
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #333;
+}
+
+/* Card container */
+.container {
+    width: 85%;
+    max-width: 900px;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 16px;
+    padding: 30px;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.25);
+    backdrop-filter: blur(8px);
+}
+
+/* Heading */
+.container h2 {
+    text-align: center;
+    font-size: 26px;
+    font-weight: 700;
+    margin-bottom: 25px;
+    color: #2c3e50;
+    letter-spacing: 0.5px;
+}
+
+/* Add employee button container */
+.mt-3 {
+    text-align: right;
+    margin-bottom: 20px;
+}
+
+/* Buttons */
+.btn {
+    padding: 10px 18px;
+    border-radius: 10px;
+    font-weight: 600;
+    text-decoration: none;
+    display: inline-block;
+    transition: all 0.25s ease;
+}
+
+.btn-success {
+    background: linear-gradient(135deg, #28a745, #20c997);
+    color: #fff;
+    box-shadow: 0 6px 15px rgba(40, 167, 69, 0.35);
+}
+
+.btn-success:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 22px rgba(40, 167, 69, 0.45);
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+/* Table header */
+thead {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+thead th {
+    padding: 14px 16px;
+    text-align: left;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #fff;
+}
+
+/* Table body rows */
+tbody tr {
+    transition: all 0.3s ease;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f4f6fb;
+}
+
+tbody tr:nth-child(odd) {
+    background-color: #ffffff;
+}
+
+/* Hover effect */
+tbody tr:hover {
+    transform: scale(1.01);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.12);
+    background-color: #eef1ff;
+}
+
+/* Cells */
+td {
+    padding: 14px 16px;
+    font-size: 15px;
+    color: #2f3640;
+}
+
+/* Clickable Employee ID */
+.emp-link {
+    color: #4e73df;
+    font-weight: 600;
+    text-decoration: none;
+    padding: 6px 12px;
+    border-radius: 8px;
+    background: rgba(78, 115, 223, 0.1);
+    transition: all 0.25s ease;
+}
+
+.emp-link:hover {
+    background: #4e73df;
+    color: #fff;
+    box-shadow: 0 8px 18px rgba(78, 115, 223, 0.4);
+}
+
+/* Status badges */
+.status-active,
+.status-inactive {
+    display: inline-block;
+    padding: 6px 14px;
+    font-size: 13px;
+    font-weight: 600;
+    border-radius: 20px;
+}
+
+/* Active */
+.status-active {
+    color: #1e7e34;
+    background: linear-gradient(135deg, #d4edda, #a8e6cf);
+}
+
+/* Inactive */
+.status-inactive {
+    color: #a71d2a;
+    background: linear-gradient(135deg, #f8d7da, #f5b7b1);
+}
